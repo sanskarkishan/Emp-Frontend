@@ -24,5 +24,4 @@ class EmployeeService{
         return axios.patch(EMPLOYEE_S_API_BASE_URL + '/' + id, employee);
     }
 }
-
 export default new EmployeeService();
