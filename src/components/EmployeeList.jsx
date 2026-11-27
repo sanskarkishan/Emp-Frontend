@@ -86,7 +86,7 @@ const EmployeeList = () => {
                       <td className="py-3 px-4">{employee.name}</td>
                       <td className="text-center py-3 px-4">{employee.phone}</td>
                       <td className="py-3 px-4">{employee.email}</td>
-                      <td className="text-center py-3 px-4">{employee.depart}</td>
+                      <td className="text-center py-3 px-4">{employee.dpart}</td>
                       <td className="text-center py-3 px-4 space-x-2">
                         <button
                           className="bg-red-500 hover:bg-red-600 text-white rounded px-3 py-1 transition"

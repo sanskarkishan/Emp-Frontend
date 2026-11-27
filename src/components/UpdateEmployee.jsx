@@ -11,7 +11,7 @@ const UpdateEmployee = () => {
     name: "",
     phone: "",
     email: "",
-    depart: ""
+    dpart: ""
   });
 
   const handleChange = (e) => {
@@ -76,9 +76,9 @@ const UpdateEmployee = () => {
             placeholder="Enter Email"
           />
           <input
-            value={employee.depart}
+            value={employee.dpart}
             onChange={handleChange}
-            name="depart"
+            name="dpart"
             className="rounded-lg w-full py-2 px-4 text-sm sm:text-base border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
             type="text"
             placeholder="Enter Department"

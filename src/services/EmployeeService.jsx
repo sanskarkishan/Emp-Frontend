@@ -21,7 +21,7 @@ class EmployeeService{
     }
 
     updateEmployee(employee, id){
-        return axios.put(EMPLOYEE_S_API_BASE_URL + '/' + id, employee);
+        return axios.patch(EMPLOYEE_S_API_BASE_URL + '/' + id, employee);
     }
 }
 
